@@ -1,2 +1,2 @@
-// Cloudflare Worker deploy করার পর এখানে আপনার Backend URL বসাবেন।
-export const API_BASE_URL = "https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev";
+// Ki Korbo AI Backend
+export const API_BASE_URL = "https://ki-korbo-backend.mohammadali32805.workers.dev";
